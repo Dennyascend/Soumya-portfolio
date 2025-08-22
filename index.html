@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soumya Sharif - Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Rajdhani:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Lofi music -->
+  <audio autoplay loop id="bg-music">
+   <source src="rainy-lofi-city-lofi-music-332746.mp3" type="audio/mpeg">
+  </audio>
+
+<!-- Floating Mini Music Player -->
+  <button id="music-btn">
+   <span id="music-icon">▶️</span> <span id="music-text">Play Music</span>
+  </button>
+
+
+
+    <video autoplay muted loop id="bg-video">
+     <source src="Night City Pixel Art – Cyberpunk Skyline.mp4" type="video/mp4">
+    </video>
+
+  <header>
+    <h1>Soumya Sharif</h1>
+    <p>Computer Science Student | Cybersecurity & Game Development Enthusiast</p>
+    <p>📞 94246476100 | 📧 sharifsoumya@gmail.com</p>
+    <p><a href="https://linkedin.com/in/soumya-sharif-9b875a289/" target="_blank">LinkedIn</a> | 
+       <a href="https://github.com/Dennyascend" target="_blank">GitHub</a></p>
+  </header>
+
+  <section>
+    <h2>🎯 Skills</h2>
+    <ul>
+      <li>Languages: C++, Java, Python, SQL</li>
+      <li>Web Development: HTML, CSS, JavaScript</li>
+      <li>Cybersecurity: Ethical Hacking, Phishing Detection, Vulnerability Assessment, Pen Testing</li>
+      <li>Cloud: Google Cloud, AWS</li>
+      <li>Coursework: Data Structures & Algorithms, Computer Networks, DBMS, Operating Systems (Linux, Windows)</li>
+      <li>Tools: Git, VS Code, Nmap, Wireshark, Burp Suite</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>💼 Work Experience</h2>
+    <div class="card">
+      <h3>BHEL – IT Department Intern (Aug–Oct 2024)</h3>
+      <ul>
+        <li>Trained in IT infrastructure & digital systems in an industrial setting.</li>
+        <li>Exposure to server management, LAN/WAN, virtualization, cybersecurity practices.</li>
+        <li>Hands-on with ERP systems (SAP MM & PP), SCADA, IIoT integration.</li>
+        <li>Worked on disaster recovery planning & system optimization.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>🕹️ Projects</h2>
+    <div class="card">
+      <h3>Blade of Ronin – 2D Fighting Game</h3>
+      <ul>
+        <li>Developed using Pygame with advanced event handling (5+ events).</li>
+        <li>Optimized FPS stability (100+ → steady 60) for smooth gameplay.</li>
+        <li>Designed UI: score tracker, health bar, timer.</li>
+        <li>Implemented collision detection for 5+ objects with efficient processing (0.05s → 0.02s).</li>
+      </ul>
+      <div class="project-buttons">
+        <a class="project-link" href="blade_of_ronin.html"
+           onclick="event.preventDefault(); 
+            new Audio('game-start-6104.mp3').play(); 
+            setTimeout(() => { window.location.href='blade_of_ronin.html'; }, 900);"
+            >🎮 Play Game</a> 
+        <a class="project-link secondary" href="https://github.com/Dennyascend/Blade_of_the_Ronin-" target="_blank">📂 GitHub Repo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Pomodoro Timer – Web Productivity App</h3>
+      <ul>
+        <li>Built with HTML, CSS, JavaScript.</li>
+        <li>Automated 25-min work / 5-min break cycles.</li>
+        <li>Interactive DOM updates for session tracking.</li>
+        <li>Optimized JS to reduce reflows for smooth countdowns.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>📚 Education</h2>
+    <p><strong>B.Tech in Computer Science</strong> – Technocrats Institute of Technology, Bhopal</p>
+    <p>CGPA: 8.32/10 (till 2025)</p>
+    <p>12th Boards: 77%</p>
+  </section>
+
+  <section>
+    <h2>🏅 Certifications</h2>
+    <ul>
+      <li>Google Foundation Cybersecurity (Coursera, 2025)</li>
+      <li>AI for India 2.0 (2023)</li>
+      <li>Java Programming – CodeChef (2023)</li>
+      <li>Python Programming – GUVI (2022)</li>
+      <li>Cloud Labs: Google Cloud & AWS (2023)</li>
+      <li>Networking & Operating Systems (2025)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🚀 Achievements</h2>
+    <ul>
+      <li>Finalist – Tata Imagination Challenge (2024)</li>
+      <li>AI for Impact Hackathon (Google, 2022)</li>
+      <li>50k+ Views on Pinterest for Creative Content (2023)</li>
+      <li>Unity Junior Programmer Pathway Completed (2023)</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>👩‍💻 Extracurriculars</h2>
+    <ul>
+      <li>Founder – Shirora (handmade clay accessories shop)</li>
+      <li>Musician (guitarist), painter, creative crafter</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Soumya Sharif</p>
+  </footer>
+  <script src="script.js"></script>
+
+</body>
+</html>

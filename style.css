@@ -1,0 +1,181 @@
+/* ==== Base Theme ==== */
+body {
+  margin: 0;
+  font-family: 'Rajdhani', sans-serif;
+  font-size: 18px;   /* larger base text */
+  font-weight: 600;  /* semi-bold for readability */
+  line-height: 1.9;
+  background: #000; /* fallback if video fails */
+  color: #eee;
+  text-align: center;
+}
+
+/* Headings */
+h1, h2 {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 700; /* bold headings */
+}
+h1 {
+  font-size: 2.8rem; /* bigger */
+  text-shadow: 0 0 10px #9d4edd;
+  animation: pulse-glow 2.5s infinite alternate;
+}
+h2 {
+  font-size: 1.6rem; /* bigger */
+  margin-top: 40px;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #ff3399;
+}
+
+/* ==== Layout ==== */
+header {
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.75); /* transparent black */
+  box-shadow: 0 0 15px #9d4edd;
+}
+section {
+  border-bottom: 2px solid rgba(157, 78, 221, 0.6);
+  box-shadow: 0 0 10px rgba(157, 78, 221, 0.6);
+  padding: 20px 0 25px;
+  margin-bottom: 40px;
+}
+section:last-of-type {
+  border-bottom: none;
+  box-shadow: none;
+}
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.75); /* transparent black */
+}
+
+/* ==== Resume Cards ==== */
+.card {
+  background: rgba(0, 0, 0, 0.75); /* transparent black */
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(157,78,221,0.6);
+  max-width: 900px;
+  text-align: left;
+}
+.card h3 {
+  color: #ff3399;
+}
+.card p,
+.card li {
+  font-size: 18px;  /* larger */
+  font-weight: 600; /* bold */
+}
+
+/* ==== Project Buttons ==== */
+.project-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.project-link {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #9d4edd;
+  color: #fff;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s;
+  font-weight: 700;
+}
+.project-link:hover {
+  background: #7b2cbf;
+  box-shadow: 0 0 10px #bb86fc;
+  transform: scale(1.05);
+}
+.project-link.secondary {
+  background: #ff0066;
+}
+.project-link.secondary:hover {
+  background: #cc0052;
+  box-shadow: 0 0 10px #ff3399;
+}
+
+/* ==== Game Page ==== */
+body.game-page {
+  background: url('aDVd6aj.gif') no-repeat center center fixed; 
+  background-size: cover;
+  color: #bb86fc; 
+  display: flex;
+  flex-direction: column; 
+  justify-content: center; 
+  align-items: center; 
+  min-height: 100vh;
+}
+.video-container {
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 0 20px #9d4edd;
+  border: 3px solid #9d4edd;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+.back-link {
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #9d4edd;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: all 0.3s;
+  font-weight: 700;
+}
+.back-link:hover {
+  background: #7b2cbf;
+  box-shadow: 0 0 10px #bb86fc;
+  transform: scale(1.05);
+}
+
+/* ==== Animations ==== */
+@keyframes pulse-glow {
+  0% { text-shadow: 0 0 10px #9d4edd, 0 0 20px #9d4edd, 0 0 30px #bb86fc; }
+  50% { text-shadow: 0 0 20px #bb86fc, 0 0 40px #bb86fc, 0 0 60px #ff66cc; }
+  100% { text-shadow: 0 0 10px #9d4edd, 0 0 20px #9d4edd, 0 0 30px #bb86fc; }
+}
+
+/* ==== Fullscreen Video Background ==== */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+#music-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 25px; /* mini player look */
+  background: rgba(0, 0, 0, 0.5); /* semi-transparent */
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+#music-btn:hover {
+  background: rgba(0, 0, 0, 0.7);
+  transform: scale(1.05);
+}
